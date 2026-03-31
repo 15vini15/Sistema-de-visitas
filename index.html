@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/faviconV2.png" type="image/x-icon">
+    <title>Sistema de Agendamento V2 - Cadastro Único</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <img src="img/logo prefeitura.png" alt="Logo Jardim" class="header-logo">
+            
+            <div class="header-text">
+                <h1>PREFEITURA DE JARDIM - CEARÁ</h1>
+                <p>Secretaria de Desenvolvimento Social e do Trabalho</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <img src="img/logo.png" alt="Logo CadÚnico" class="logo-cad">
+        
+        <h2>Gestão de Atendimento</h2>
+
+        <div class="menu-buttons">
+            <button id="btnCriar" class="btn btn-criar">Criar Agendamento</button>
+        </div>
+
+        <div class="footer-decor">
+            Sistema Interno - Uso Exclusivo
+        </div>
+    </div>
+
+    <footer id="mainFooter" class="main-footer">
+        <div class="footer-content">
+            <img src="img/rodape.jpeg" alt="Logos Institucionais" class="footer-image">
+            <p>© 2026 Prefeitura de Jardim - Ceará</p>
+        </div>
+    </footer>
+
+    <div id="modalAgendamento" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Novo Agendamento</h3>
+            <form id="formAgendamento">
+                <div class="form-grid">
+                    <input type="text" id="nome" placeholder="Nome da Pessoa" required>
+                    <input type="text" id="apelido" placeholder="Apelido" required>
+                    <input type="text" id="cpf" placeholder="CPF (Somente números)" required>
+                    <input type="text" id="motivo" placeholder="Motivo" required>
+                    <input type="text" id="status" placeholder="Status" required>
+                    <input type="text" id="endereco" placeholder="Endereço; N; Referência" required>
+                    <textarea id="observacao" placeholder="Observação" required></textarea>
+                    
+                    <div class="select-group">
+                        <select id="responsavel" required onchange="checarResponsavel(this.value)">
+                            <option value="" disabled selected>Responsável pelo Agendamento *</option>
+                            <option value="Entrevistador">1- Entrevistador do CadÚnico</option>
+                            <option value="Assistente Social">2- Assistente Social</option>
+                            <option value="Coordenação">3- Coordenação</option>
+                            <option value="Recepção SEDEST">4- Recepção SEDEST</option>
+                        </select>
+                    </div>
+    
+                    <input type="text" id="nomeEntrevistador" placeholder="Nome do Entrevistador" style="display: none;">
+                </div>
+    
+                <button type="submit" id="btnSalvar" class="btn btn-criar">Salvar Agendamento</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
