@@ -1,4 +1,4 @@
-const URL_PLANILHA = "SUA_URL_DO_GOOGLE_SCRIPT_AQUI";
+const URL_PLANILHA = "https://script.google.com/macros/s/AKfycbzaLyogNeCG6W3laXUP92xUqvcsxwioffcZ9FWtfeVjPplpHgEYR-g6X99P1tYvqsqV/exec";
 
 const modal = document.getElementById("modalAgendamento");
 const btnCriar = document.getElementById("btnCriar");
